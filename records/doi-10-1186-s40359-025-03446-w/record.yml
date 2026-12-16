@@ -1,0 +1,85 @@
+schema_version: 1.0
+id: doi-10-1186-s40359-025-03446-w
+doi: 10.1186/s40359-025-03446-w
+bibliography:
+  title: "Non-immersive virtual environments for the treatment of hoarding disorder: a preliminary randomized controlled trial based on a non-clinical sample"
+  authors: "Susanna Pardini; Silvia Olivetto; Massimiliano Martinelli; Caterina Novara"
+  journal: "BMC Psychology"
+  volume: '13'
+  issue: ~
+  pages: '1078'
+  year: 2025
+dpg:
+  authors:
+  - Susanna Pardini
+  - Silvia Olivetto
+  - Massimiliano Martinelli
+  - Caterina Novara
+  verified: yes
+  verification_source: "Final article XML (Europe PMC PMC12482182, read locally 2026-11-25): All four authors at Department of General Psychology, University of Padua (Pardini also Fondazione Bruno Kessler). 2025, 13, 1078."
+source:
+  pdf_file: ~
+  pdf_path: ~
+  md5: ~
+  article_url: https://europepmc.org/articles/PMC12482182
+  iris_handle: 11577/3563047
+  note: Final article read locally from cached Europe PMC XML on 2026-11-25. No PDF processed and no external resource opened.
+  access_attempts:
+  - date: '2026-11-25'
+    url: https://europepmc.org/articles/PMC12482182
+    outcome: Full text read from the local Europe PMC XML cache of 00-shortlist.R.
+screening:
+  status: screened-reject
+  first_screened_at: '2026-11-25'
+  last_screened_at: '2026-11-25'
+  algorithm_version: online-xml-ordinary
+  algorithm_score: ~
+  algorithm_suggestion: ~
+  agent_reviewed: yes
+  reviewer: agent
+  final_decision: reject
+  final_note: "Reject as OA only: trial explicitly retrospectively registered (NCT07160543); data on reasonable request. All authors DPG; 2025, 13:1078. Inventory gold OA."
+  review_mode: ordinary
+  scope:
+    corpus: DPG 2025-2026 (keyword shortlist 2026-11-25, improved 00-shortlist.R, batch 32; inventory list-2026-11-04.xlsx)
+    eligible: yes
+    reason: year-and-DPG-affiliation-verified
+    citation_year: 2025
+human_override: ~
+open_science:
+  preregistration: no
+  registered_report: ~
+  open_data: ~
+  open_code: ~
+  open_materials: ~
+  open_protocol: ~
+  open_access: yes
+  reusable_tool: ~
+resources:
+  article: https://doi.org/10.1186/s40359-025-03446-w
+  preregistration: []
+  data: []
+  code: []
+  materials: []
+  protocol: []
+evidence:
+- claims: []
+  source: article_xml
+  location: "Abstract (Trial registration); Data availability"
+  passage: "ClinicalTrials.gov NCT07160543 declared retrospectively registered (published 5 September 2025), so not a prospective preregistration. Data available upon reasonable request."
+  url: https://europepmc.org/articles/PMC12482182
+  verification: agent-verified
+- claims: open_access
+  source: inventory
+  location: 'Inventory list-2026-11-04.xlsx, unpaywall: Tipologia Open Access (OA), normalized DOI match; checked 2026-11-25'
+  passage: Inventory classifies the article as gold, qualifying for the OA badge.
+  url: https://doi.org/10.1186/s40359-025-03446-w
+  verification: unverified
+curation:
+  status: not-selected
+  why_open: ~
+  public_summary: ~
+  topics: []
+publication:
+  published: no
+  featured: no

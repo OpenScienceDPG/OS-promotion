@@ -1,0 +1,114 @@
+schema_version: 1.0
+id: doi-10-1016-j-jenvp-2026-103015
+doi: 10.1016/j.jenvp.2026.103015
+bibliography:
+  title: "Environmental representation in action: gender differences and alignment effects in pointing kinematics"
+  authors: "Sonia Betti; Veronica Muffato; Davide Conte; C. Karadeniz; Luisa Sartori; Chiara Meneghetti"
+  journal: "Journal of Environmental Psychology"
+  volume: '111'
+  issue: ~
+  pages: '103015'
+  year: 2026
+dpg:
+  authors:
+  - Sonia Betti
+  - Veronica Muffato
+  - Davide Conte
+  - C. Karadeniz
+  - Luisa Sartori
+  - Chiara Meneghetti
+  verified: yes
+  verification_source: "Final publisher PDF (read locally 2026-11-25): all six authors share the single affiliation Department of General Psychology, University of Padova. Journal of Environmental Psychology 111 (2026) 103015; available online 28 March 2026."
+source:
+  pdf_file: ~
+  pdf_path: ~
+  md5: ~
+  article_url: https://doi.org/10.1016/j.jenvp.2026.103015
+  iris_handle: 11577/3592404
+  note: Final open-access publisher PDF read locally from the 00-shortlist.R full-text cache on 2026-11-25; not processed by the repository PDF scripts. No supporting external resource opened.
+  access_attempts:
+  - date: '2026-11-25'
+    url: https://doi.org/10.1016/j.jenvp.2026.103015
+    outcome: Final CC BY PDF (OpenAlex OA location) read from the local full-text cache.
+screening:
+  status: ready
+  first_screened_at: '2026-11-25'
+  last_screened_at: '2026-11-25'
+  algorithm_version: online-pdf-ordinary
+  algorithm_score: ~
+  algorithm_suggestion: ~
+  agent_reviewed: yes
+  reviewer: agent
+  final_decision: keep
+  final_note: "Keep in ordinary mode, declaration-based: Data availability states that data are available on Figshare with DOI link 10.6084/m9.figshare.30399985.v1 (split across two lines in the PDF, missed by the shortlist scan). Resource not opened, Enrico check pending. No preregistration or code statement. All authors DPG; 2026, vol. 111. Inventory hybrid OA."
+  review_mode: ordinary
+  scope:
+    corpus: DPG 2025-2026 (diagnostic scan of low-signal inventory papers 2026-11-25, batch 31; shortlist 2026-11-25 empty; inventory list-2026-11-04.xlsx)
+    eligible: yes
+    reason: year-and-DPG-affiliation-verified
+    citation_year: 2026
+human_override: ~
+open_science:
+  preregistration: ~
+  registered_report: ~
+  open_data: yes
+  open_code: ~
+  open_materials: ~
+  open_protocol: ~
+  open_access: yes
+  reusable_tool: ~
+resources:
+  article: https://doi.org/10.1016/j.jenvp.2026.103015
+  preregistration: []
+  data: https://doi.org/10.6084/m9.figshare.30399985.v1
+  code: []
+  materials: []
+  protocol: []
+evidence:
+- claims:
+  - open_data
+  source: pdf
+  location: PDF p.6, Data availability
+  passage: Paper declares that the data are available on Figshare and supplies the DOI link. Declaration and link read; resource not opened, manual check pending.
+  url: https://doi.org/10.6084/m9.figshare.30399985.v1
+  verification: unverified
+- claims: open_access
+  source: inventory
+  location: 'Inventory list-2026-11-04.xlsx, unpaywall: Tipologia Open Access (OA), normalized DOI match; checked 2026-11-25'
+  passage: Inventory classifies the article as hybrid, qualifying for the OA badge.
+  url: https://doi.org/10.1016/j.jenvp.2026.103015
+  verification: unverified
+curation:
+  status: curated
+  why_open: I dati raccolti; L'articolo, gratuito sul sito della rivista
+  public_summary: >-
+    Quando qualcuno ci chiede la strada, spesso rispondiamo indicando con il dito.
+    Ma il modo in cui muoviamo quel dito rivela come ci rappresentiamo lo spazio nella
+    mente? Un gruppo di ricerca dell'Università di Padova ha chiesto a 34 studenti e
+    studentesse di immaginarsi in un luogo ben noto vicino al dipartimento, rivolti
+    verso un altro, e di indicare un terzo punto. A volte la direzione immaginata
+    coincideva con quella del corpo, altre volte bisognava ruotarsi con la mente.
+    Telecamere speciali registravano con precisione ogni movimento dell'indice.
+    Quando serviva la rotazione mentale, i partecipanti partivano più tardi, si
+    muovevano più lentamente ed erano meno sicuri della risposta. Uomini e donne
+    erano ugualmente precisi, ma gli uomini facevano movimenti un po' più veloci e
+    ampi. Un modo nuovo per leggere nei gesti come la mente rappresenta lo spazio.
+  topics: []
+  resource_review:
+    status: pending
+    assigned_to: Enrico
+    practices:
+    - open_data
+  summary_review:
+    by: agent
+    at: '2026-11-25'
+    scientific_check: pass
+    editorial_check: pass
+    fact_sources:
+    - 'Introduction: people often answer requests for directions by pointing; question whether pointing kinematics reflect spatial representation.'
+    - 'Methods: 34 undergraduates (17 women, 17 men) pointed to familiar locations of the Psychology Department area after imagining standing at one landmark facing another; aligned versus counter-aligned configurations (imagined rotation over 90 degrees); 3D infrared motion capture of the index finger.'
+    - 'Results/Discussion: counter-aligned pointing had longer reaction times and movement durations, lower velocities and lower confidence; accuracy and confidence did not differ by gender; men produced slightly faster movements and larger displacement.'
+    review_note: 'Scientific reread: gender differences described as small, as in the paper; no brain claim. Editorial reread: kinematics and alignment explained in plain words. The final PDF still shows an anonymised ethics committee name: not mentioned.'
+publication:
+  published: no
+  featured: no

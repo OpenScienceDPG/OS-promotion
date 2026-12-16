@@ -1,0 +1,83 @@
+schema_version: 1.0
+id: doi-10-1093-sleep-zsaf409
+doi: 10.1093/sleep/zsaf409
+bibliography:
+  title: "Experimentally induced REM sleep fragmentation affects psychophysiological habituation to emotional stimuli"
+  authors: "Lorenzo Viselli; Federico Salfi; Federica Naccarato; Benedetto Arnone; Domenico Corigliano; Giulia Amicucci; Fabiana Festucci; Costanza Colombo; Nicola Cellini; Daniela Tempesta; Michele Ferrara; Aurora D'Atri"
+  journal: "Sleep"
+  volume: '49'
+  issue: '4'
+  pages: 'zsaf409'
+  year: 2026
+dpg:
+  authors:
+  - Costanza Colombo
+  - Nicola Cellini
+  verified: yes
+  verification_source: "Final article XML (Europe PMC PMC13089512, read locally 2026-11-25): Colombo and Cellini at Department of General Psychology, University of Padova. Sleep 2026, 49(4), zsaf409; online 23 December 2025."
+source:
+  pdf_file: ~
+  pdf_path: ~
+  md5: ~
+  article_url: https://europepmc.org/articles/PMC13089512
+  iris_handle: 11577/3615589
+  note: Final article read locally from cached Europe PMC XML on 2026-11-25. No PDF processed and no external resource opened.
+  access_attempts:
+  - date: '2026-11-25'
+    url: https://europepmc.org/articles/PMC13089512
+    outcome: Full text read from the local Europe PMC XML cache of 00-shortlist.R.
+screening:
+  status: screened-reject
+  first_screened_at: '2026-11-25'
+  last_screened_at: '2026-11-25'
+  algorithm_version: online-xml-ordinary
+  algorithm_score: ~
+  algorithm_suggestion: ~
+  agent_reviewed: yes
+  reviewer: agent
+  final_decision: reject
+  final_note: "Reject as OA only: data available from the corresponding author upon reasonable request; no registration, code or materials shared (GitHub mention is third-party Wonambi software). Colombo and Cellini printed at DPG; 2026, 49(4). Inventory hybrid OA."
+  review_mode: ordinary
+  scope:
+    corpus: DPG 2025-2026 (diagnostic scan of low-signal inventory papers 2026-11-25, batch 31; shortlist 2026-11-25 empty; inventory list-2026-11-04.xlsx)
+    eligible: yes
+    reason: year-and-DPG-affiliation-verified
+    citation_year: 2026
+human_override: ~
+open_science:
+  preregistration: ~
+  registered_report: ~
+  open_data: ~
+  open_code: ~
+  open_materials: ~
+  open_protocol: ~
+  open_access: yes
+  reusable_tool: ~
+resources:
+  article: https://doi.org/10.1093/sleep/zsaf409
+  preregistration: []
+  data: []
+  code: []
+  materials: []
+  protocol: []
+evidence:
+- claims: []
+  source: article_xml
+  location: Data availability; Methods (polysomnography scoring software)
+  passage: Data available from the corresponding author upon reasonable request. The only GitHub link is the third-party Wonambi software used for sleep scoring.
+  url: https://europepmc.org/articles/PMC13089512
+  verification: agent-verified
+- claims: open_access
+  source: inventory
+  location: 'Inventory list-2026-11-04.xlsx, unpaywall: Tipologia Open Access (OA), normalized DOI match; checked 2026-11-25'
+  passage: Inventory classifies the article as hybrid, qualifying for the OA badge.
+  url: https://doi.org/10.1093/sleep/zsaf409
+  verification: unverified
+curation:
+  status: not-selected
+  why_open: ~
+  public_summary: ~
+  topics: []
+publication:
+  published: no
+  featured: no

@@ -1,0 +1,119 @@
+schema_version: 1.0
+id: doi-10-1371-journal-pone-0319875
+doi: 10.1371/journal.pone.0319875
+bibliography:
+  title: "The Dialogue study: Protocol for a randomized clinical trial evaluating the efficacy of virtual reality-based psychotherapy plus treatment as usual versus treatment as usual for eating disorders"
+  authors: "Nina K. Hansen; Emma S. Ries; Thomas Ward; Valentina Cardi; Anne B. Christensen; Carsten Hjorthøj; Merete Nordentoft; Nadia Micali; Louise B. Glenthøj"
+  journal: "PLOS One"
+  volume: '20'
+  issue: '7'
+  pages: 'e0319875'
+  year: 2025
+dpg:
+  authors:
+  - Valentina Cardi
+  verified: yes
+  verification_source: "Final article XML (Europe PMC PMC12303276, read locally 2026-11-25): Cardi at Department of General Psychology, University of Padova (aff. 5). PLOS One 2025, 20(7), e0319875."
+source:
+  pdf_file: ~
+  pdf_path: ~
+  md5: ~
+  article_url: https://europepmc.org/articles/PMC12303276
+  iris_handle: 11577/3583320
+  note: Final article read locally from cached Europe PMC XML on 2026-11-25. No PDF processed and no supporting external resource opened.
+  access_attempts:
+  - date: '2026-11-25'
+    url: https://europepmc.org/articles/PMC12303276
+    outcome: Full text read from the local Europe PMC XML cache of 00-shortlist.R.
+screening:
+  status: ready
+  first_screened_at: '2026-11-25'
+  last_screened_at: '2026-11-25'
+  algorithm_version: online-xml-ordinary
+  algorithm_score: ~
+  algorithm_suggestion: ~
+  agent_reviewed: yes
+  reviewer: agent
+  final_decision: keep
+  final_note: "Borderline keep in ordinary mode: the open-access article is itself the published trial protocol (SPIRIT), counted as open_protocol as for doi-10-1186-s12877-026-07603-7. Preregistration not counted: ClinicalTrials.gov NCT06345040 registered 14.03.2024, after recruitment start 26.02.2024 (Trial status). Protocol published during recruitment. No open dataset (PLOS default statement only). Cardi printed at DPG; 2025, 20(7). Inventory gold OA."
+  review_mode: ordinary
+  scope:
+    corpus: DPG 2025-2026 (diagnostic scan of low-signal inventory papers 2026-11-25, batch 31; shortlist 2026-11-25 empty; inventory list-2026-11-04.xlsx)
+    eligible: yes
+    reason: year-and-DPG-affiliation-verified
+    citation_year: 2025
+human_override: ~
+open_science:
+  preregistration: no
+  registered_report: ~
+  open_data: ~
+  open_code: ~
+  open_materials: ~
+  open_protocol: yes
+  open_access: yes
+  reusable_tool: ~
+resources:
+  article: https://doi.org/10.1371/journal.pone.0319875
+  preregistration: []
+  data: []
+  code: []
+  materials: []
+  protocol: https://doi.org/10.1371/journal.pone.0319875
+evidence:
+- claims:
+  - open_protocol
+  source: article_xml
+  location: Whole article (Study Protocol); Methods (participants, interventions, outcomes, sample size, randomisation, data collection, statistical methods); S1 File (latest approved protocol)
+  passage: The open-access article is the published protocol of the randomized trial, following SPIRIT, describing eligibility, the VR avatar intervention, outcomes, assessment schedule, sample size and planned analyses. Read locally; no external resource opened.
+  url: https://doi.org/10.1371/journal.pone.0319875
+  verification: agent-verified
+- claims: []
+  source: article_xml
+  location: Abstract (Trial registration); Trial status section; Data Availability
+  passage: ClinicalTrials.gov NCT06345040 registration dated 14.03.2024, within 21 days after recruitment start (26.02.2024), so not prospective; detailed statistical analysis plan only promised before data lock. Data statement is the PLOS default "all data are in the manuscript and/or Supporting information" for a protocol without results.
+  url: https://europepmc.org/articles/PMC12303276
+  verification: agent-verified
+- claims: open_access
+  source: inventory
+  location: 'Inventory list-2026-11-04.xlsx, unpaywall: Tipologia Open Access (OA), normalized DOI match; checked 2026-11-25'
+  passage: Inventory classifies the article as gold, qualifying for the OA badge.
+  url: https://doi.org/10.1371/journal.pone.0319875
+  verification: unverified
+curation:
+  status: curated
+  why_open: Il protocollo dettagliato dello studio; L'articolo, gratuito sul sito della rivista
+  article_resources:
+    protocol: 'Entire article: published trial protocol (Study Protocol, SPIRIT), Methods sections and S1 File with the latest ethics-approved protocol.'
+  public_summary: >-
+    Molte persone con un disturbo alimentare raccontano di sentire una voce interiore
+    che commenta di continuo il loro peso e il loro valore. E se si potesse
+    affrontarla faccia a faccia? Questo articolo presenta il piano di uno studio
+    danese, con la collaborazione dell'Università di Padova, che mette alla prova una
+    terapia in realtà virtuale. Indossando un visore, i pazienti dialogano con un
+    avatar, un personaggio digitale a cui il terapeuta dà la voce del disturbo,
+    imparando a rispondergli. Novantasei pazienti saranno assegnati a sorte: metà
+    riceverà sette sedute con l'avatar oltre alle cure abituali, metà solo le cure
+    abituali. I sintomi verranno misurati all'inizio, dopo dodici settimane e dopo
+    ventiquattro. Un approccio simile ha già aiutato chi sente voci nelle psicosi:
+    questo ampio studio, condotto con rigore, verificherà se può fare lo stesso per i
+    disturbi alimentari.
+  topics: []
+  resource_review:
+    status: pending
+    assigned_to: Enrico
+    practices:
+    - open_protocol
+  summary_review:
+    by: agent
+    at: '2026-11-25'
+    scientific_check: pass
+    editorial_check: pass
+    fact_sources:
+    - 'Abstract: an estimated 94% of patients with an eating disorder report a dominant internal voice commenting on weight and self-worth; AVATAR therapy proved effective for psychotic voices.'
+    - 'Methods: participants wear a VR headset; the therapist voices the eating disorder voice through the avatar.'
+    - 'Abstract: 96 patients randomized to seven sessions of VR avatar intervention plus treatment as usual or treatment as usual; assessments at baseline, 12 and 24 weeks.'
+    - 'Abstract: first large-scale, methodologically rigorous trial of the immersive version.'
+    review_note: 'Scientific reread: future tense for a protocol; no results claimed; psychosis evidence attributed to prior research. Editorial reread: avatar explained.'
+publication:
+  published: no
+  featured: no

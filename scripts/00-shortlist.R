@@ -35,13 +35,20 @@ cat("Unprocessed articles with DOI:", nrow(x), "\n")
 x$pmcid = NA_character_
 for(ch in split(x$doi, ceiling(seq_along(x$doi)/25))){
   q = paste0("DOI:\"", ch, "\"", collapse=" OR ")
-  r = request("https://www.ebi.ac.uk/europepmc/webservices/rest/search") |>
+  r = tryCatch(request("https://www.ebi.ac.uk/europepmc/webservices/rest/search") |>
     req_url_query(query=q, format="json", pageSize=100, resultType="lite") |>
-    req_user_agent("dpg-os-screen/1.0") |> req_perform() |> resp_body_json()
+    req_user_agent("dpg-os-screen/1.0") |> req_retry(max_tries=4) |> req_perform() |> resp_body_json(),
+    error=function(e) { message("Europe PMC search failed: ", conditionMessage(e)); NULL })
   for(it in r$resultList$result) if(!is.null(it$pmcid)) x$pmcid[x$doi == tolower(it$doi)] = it$pmcid
   Sys.sleep(0.3)
 }
 xml_file = function(p) file.path(cache, "xml", paste0(p, ".xml"))
+# Fallback when the search API is down: PMCID from the DOI inside cached XMLs
+cx = list.files(file.path(cache, "xml"), "[.]xml$", full.names=TRUE); cx = cx[file.size(cx) > 5000]
+cdoi = vapply(cx, function(f) tryCatch(tolower(xml_text(xml_find_first(read_xml(f), "//article-meta/article-id[@pub-id-type='doi']"))),
+                                      error=function(e) NA_character_), "")
+miss = is.na(x$pmcid) & x$doi %in% cdoi
+x$pmcid[miss] = sub("[.]xml$", "", basename(cx))[match(x$doi[miss], cdoi)]
 pdf_file = function(d) file.path(cache, "pdf", paste0(gsub("/", "_", d), ".pdf"))
 for(p in na.omit(x$pmcid)){
   if(file.exists(xml_file(p))) next
@@ -70,26 +77,37 @@ for(ch in split(need, ceiling(seq_along(need)/40))){
   }
 }
 
-# Keyword scan, excluding reference lists where possible
+# Keyword scan of the main text; the reference list only for repository DOIs
 repo = paste0("(osf[.]io/[a-z0-9]{4,}|github[.]com/[A-Za-z0-9_.-]+/?[A-Za-z0-9_.-]*|zenodo[.]org/[a-z/0-9.]+|",
               "10[.]5281/zenodo[.][0-9]+|figshare[.]com/[^ )]+|10[.]6084/m9[.]figshare[.][0-9.]+|dataverse[^ )]*|",
               "aspredicted[.]org/[^ )]+|openneuro[.]org/[^ )]+|psycharchives[^ )]*|gitlab[.]com/[^ )]+|",
               "pavlovia[.]org/[^ )]+|researchbox[.]org/[0-9]+|researchdata[.]cab[.]unipd[.]it[^ )]*|",
               "clinicaltrials[.]gov/[^ )]+|NCT0[0-9]{7}|CRD420[0-9]+)")
+# Repository DOIs, also matched in the reference list (some journals cite the
+# study's own deposit there) and in a space-free copy (DOIs split across lines)
+repo_doi = paste0("(10[.]17605/osf[.]io/[a-z0-9]{5}|osf[.]io/[a-z0-9]{5}|10[.]5281/zenodo[.][0-9]+|10[.]6084/m9[.]figshare[.][0-9]+|",
+                  "10[.]5061/dryad[.][a-z0-9]+|10[.]17632/[a-z0-9]+|10[.]23668/psycharchives[.][0-9]+|github[.]com/[A-Za-z0-9_-]+/[A-Za-z0-9_.-]+)")
+registry = "clinicaltrials[.]gov|NCT0[0-9]{7}|CRD420[0-9]+|PROSPERO|ISRCTN[0-9]+|DRKS[0-9]+|ACTRN[0-9]+|aspredicted"
 open_stmt = paste0("(openly|publicly|freely) (available|accessible)|available (at|on|in|from|via) (https?|the open science|osf|github|zenodo|figshare|a public)|",
                    "can be (found|retrieved|accessed|downloaded)|deposited|are available at|is available at|available in (a|the) (public|online|osf)|online repositor")
 x$src = "none"; x$links = ""; x$prereg = FALSE; x$onreq = FALSE; x$open_stmt = FALSE
 for(i in seq_len(nrow(x))){
-  t = ""
+  t = ""; refs = ""
   if(has_xml[i]){
-    d = read_xml(xml_file(x$pmcid[i])); xml_remove(xml_find_all(d, "//ref-list")); t = xml_text(d); x$src[i] = "epmc"
+    d = read_xml(xml_file(x$pmcid[i])); rl = xml_find_all(d, "//ref-list")
+    refs = paste(xml_text(rl), collapse=" "); xml_remove(rl); t = xml_text(d); x$src[i] = "epmc"
   } else if(file.exists(pdf_file(x$doi[i]))){
-    t = tryCatch(paste(suppressMessages(pdf_text(pdf_file(x$doi[i]))), collapse="\n"), error=function(e) "")
-    t = sub("(?s)\n\\s*(References|REFERENCES|Bibliography)\\s*\n.*$", "", t, perl=TRUE); x$src[i] = "pdf"
+    full = tryCatch(paste(suppressMessages(pdf_text(pdf_file(x$doi[i]))), collapse="\n"), error=function(e) "")
+    t = sub("(?s)\n\\s*(References|REFERENCES|Bibliography)\\s*\n.*$", "", full, perl=TRUE); x$src[i] = "pdf"
+    refs = substr(full, nchar(t) + 1, nchar(full))
   }
   t = gsub("[​­]", "", gsub("\\s+", " ", t))
-  x$links[i] = paste(unique(regmatches(t, gregexpr(repo, t, ignore.case=TRUE, perl=TRUE))[[1]]), collapse=" ; ")
-  x$prereg[i] = grepl("preregist|pre-regist|registered report|in-principle accept", t, ignore.case=TRUE)
+  refs = gsub("[​­]", "", gsub("\\s+", "", refs)); nosp = gsub(" ", "", t)
+  found = c(regmatches(t, gregexpr(repo, t, ignore.case=TRUE, perl=TRUE))[[1]],
+            regmatches(nosp, gregexpr(repo_doi, nosp, ignore.case=TRUE, perl=TRUE))[[1]],
+            paste0("ref:", regmatches(refs, gregexpr(repo_doi, refs, ignore.case=TRUE, perl=TRUE))[[1]]))
+  x$links[i] = paste(unique(found[found != "ref:"]), collapse=" ; ")
+  x$prereg[i] = grepl(paste0("preregist|pre-regist|registered report|in-principle accept|", registry), t, ignore.case=TRUE)
   x$onreq[i] = grepl("upon request|on request|reasonable request", t, ignore.case=TRUE)
   m = regexpr("data (availability|accessibility|sharing)|availability of data|open practices", t, ignore.case=TRUE)
   das = if(m > 0) substr(t, m, m + 400) else ""
@@ -97,7 +115,7 @@ for(i in seq_len(nrow(x))){
 }
 
 # Tiers and priority: 2026 first, then 2025; A before B; no full text last
-link = grepl("osf|github|zenodo|figshare|dataverse|aspredicted|openneuro|psycharchives|gitlab|pavlovia|researchbox|researchdata", x$links, ignore.case=TRUE)
+link = grepl("osf|github|zenodo|figshare|dataverse|aspredicted|openneuro|psycharchives|gitlab|pavlovia|researchbox|researchdata|dryad|10[.]17632", x$links, ignore.case=TRUE)
 x$tier = ifelse(x$src == "none", "D-no-fulltext",
          ifelse(link & x$open_stmt, "A-statement+link",
          ifelse(link | x$prereg, "B-link-or-prereg", "C-no-signal")))

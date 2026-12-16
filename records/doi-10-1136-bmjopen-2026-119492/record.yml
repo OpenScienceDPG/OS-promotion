@@ -1,0 +1,120 @@
+schema_version: 1.0
+id: doi-10-1136-bmjopen-2026-119492
+doi: 10.1136/bmjopen-2026-119492
+bibliography:
+  title: "Safe discontinuation of antidepressants in individuals with clinically remitted depressive disorders: study protocol for a randomised controlled trial"
+  authors: "Giovanni Ostuzzi; Chiara Gastaldon; Debora Zaccoletti; Francesco Bartoli; Giulia Belnome; Giuseppe Carrà; Simone Cavallotti; Ioana Alina Cristea; Armando D'Agostino; Pasquale De Fazio; Renato de Filippis; Carolina Gottardi; Caterina Novara; Davide Papola; Ilaria Riboldi; Federico Tedeschi; Francesco Amaddeo; Corrado Barbui"
+  journal: "BMJ Open"
+  volume: '16'
+  issue: '7'
+  pages: 'e119492'
+  year: 2026
+dpg:
+  authors:
+  - Ioana Alina Cristea
+  - Caterina Novara
+  verified: yes
+  verification_source: "Final article XML (Europe PMC PMC13374453, read locally 2026-11-25): Cristea and Novara at Department of General Psychology, University of Padua (aff. 5). BMJ Open 2026, 16(7), e119492."
+source:
+  pdf_file: ~
+  pdf_path: ~
+  md5: ~
+  article_url: https://europepmc.org/articles/PMC13374453
+  iris_handle: 11577/3611899
+  note: Final article read locally from cached Europe PMC XML on 2026-11-25. No PDF processed and no supporting external resource opened.
+  access_attempts:
+  - date: '2026-11-25'
+    url: https://europepmc.org/articles/PMC13374453
+    outcome: Full text read from the local Europe PMC XML cache of 00-shortlist.R.
+screening:
+  status: ready
+  first_screened_at: '2026-11-25'
+  last_screened_at: '2026-11-25'
+  algorithm_version: online-xml-ordinary
+  algorithm_score: ~
+  algorithm_suggestion: ~
+  agent_reviewed: yes
+  reviewer: agent
+  final_decision: keep
+  final_note: "Borderline keep in ordinary mode: the open-access article is itself the published trial protocol (SPIRIT), counted as open_protocol as for doi-10-1186-s12877-026-07603-7. Preregistration left unknown: NCT07393919 printed without URL or registration date (recruitment started 18 February 2026). Data only promised for EUDAT B2SHARE and otherwise on request. Protocol published during recruitment. Cristea and Novara printed at DPG; 2026, 16(7). Inventory gold OA."
+  review_mode: ordinary
+  scope:
+    corpus: DPG 2025-2026 (diagnostic scan of low-signal inventory papers 2026-11-25, batch 31; shortlist 2026-11-25 empty; inventory list-2026-11-04.xlsx)
+    eligible: yes
+    reason: year-and-DPG-affiliation-verified
+    citation_year: 2026
+human_override: ~
+open_science:
+  preregistration: ~
+  registered_report: ~
+  open_data: ~
+  open_code: ~
+  open_materials: ~
+  open_protocol: yes
+  open_access: yes
+  reusable_tool: ~
+resources:
+  article: https://doi.org/10.1136/bmjopen-2026-119492
+  preregistration: []
+  data: []
+  code: []
+  materials: []
+  protocol: https://doi.org/10.1136/bmjopen-2026-119492
+evidence:
+- claims:
+  - open_protocol
+  source: article_xml
+  location: Whole article (study protocol); Methods and analysis (design, setting, eligibility, interventions, outcomes, data collection, sample size, statistical analysis)
+  passage: The open-access article is the published protocol of the DISCARD randomised trial, following SPIRIT, describing eligibility, the two tapering schedules, outcomes, follow-up, sample size and planned analyses. Read locally; no external resource opened.
+  url: https://doi.org/10.1136/bmjopen-2026-119492
+  verification: agent-verified
+- claims: []
+  source: article_xml
+  location: Abstract (Trial registration); Methods (recruitment start); Data availability statements
+  passage: Trial registration NCT07393919 printed without URL or registration date; recruitment started 18 February 2026. Participant data "will be uploaded" to EUDAT B2SHARE (future) and the formal statement says data are available upon reasonable request.
+  url: https://europepmc.org/articles/PMC13374453
+  verification: agent-verified
+- claims: open_access
+  source: inventory
+  location: 'Inventory list-2026-11-04.xlsx, unpaywall: Tipologia Open Access (OA), normalized DOI match; checked 2026-11-25'
+  passage: Inventory classifies the article as gold, qualifying for the OA badge.
+  url: https://doi.org/10.1136/bmjopen-2026-119492
+  verification: unverified
+curation:
+  status: curated
+  why_open: Il protocollo dettagliato dello studio; L'articolo, gratuito sul sito della rivista
+  article_resources:
+    protocol: 'Entire article: published trial protocol (SPIRIT), Methods and analysis sections.'
+  public_summary: >-
+    Tante persone continuano a prendere un antidepressivo a lungo anche quando la
+    depressione è passata, e smettere non è sempre semplice: ridurlo male può
+    provocare sintomi fastidiosi. Qual è il modo migliore per scalare la dose?
+    Questo articolo presenta il piano di uno studio in quattro ospedali universitari
+    italiani, con la supervisione metodologica dell'Università di Padova. Circa 150
+    adulti che stanno bene e assumono un antidepressivo da almeno sei mesi saranno
+    assegnati a sorte a due strategie: togliere ogni due settimane una quantità
+    fissa di farmaco, oppure togliere ogni volta un quinto o un quarto della dose
+    del momento, così che i passi diventino sempre più piccoli. I ricercatori
+    conteranno quante persone riescono a sospendere il farmaco senza doverlo
+    riprendere, seguendole per circa otto mesi. Una risposta concreta a una domanda
+    che molti pazienti e medici si pongono.
+  topics: []
+  resource_review:
+    status: pending
+    assigned_to: Enrico
+    practices:
+    - open_protocol
+  summary_review:
+    by: agent
+    at: '2026-11-25'
+    scientific_check: pass
+    editorial_check: pass
+    fact_sources:
+    - 'Abstract: unnecessary long-term antidepressant use is common; discontinuation can cause withdrawal symptoms; no randomised evidence on tapering strategies.'
+    - 'Methods: multicentre trial at four Italian university hospitals (Verona, Milan, Milano-Bicocca, Catanzaro); University of Padua responsible for methodological supervision and monitoring.'
+    - 'Abstract: about 150 adults with remitted depressive disorders on an antidepressant for at least 6 months, randomised to linear tapering (50% of the minimum effective dose every 2 weeks) or hyperbolic tapering (20-25% every 2 weeks).'
+    - 'Abstract: primary outcome failure to discontinue or re-initiation within 16 weeks; follow-up visits up to 36 weeks.'
+    review_note: 'Scientific reread: future tense for a protocol; "fixed quantity" renders the linear step tied to the minimum effective dose; 36 weeks rendered as about eight months. Editorial reread: tapering explained without jargon.'
+publication:
+  published: no
+  featured: no

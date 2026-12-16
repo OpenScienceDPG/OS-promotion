@@ -1,0 +1,81 @@
+schema_version: 1.0
+id: doi-10-1016-j-nicl-2026-104078
+doi: 10.1016/j.nicl.2026.104078
+bibliography:
+  title: "Electric field strength, hippocampal volume change, and cognitive outcomes following electroconvulsive therapy: the role of sex and anatomy"
+  authors: "Margherita Biondi; Eivind Haga Ronold; Ingrid Mossige; Leif Oltedal; Olga Therese Ousdal; Christopher C. Abbott; Ketil Joachim Ødegaard; Renate Grüner; Ute Kessler"
+  journal: "NeuroImage: Clinical"
+  volume: '52'
+  issue: ~
+  pages: '104078'
+  year: 2026
+dpg:
+  authors: []
+  verified: no
+  verification_source: "Final article XML (Europe PMC PMC13694425, read locally 2026-11-25): Biondi (inventory DPG) is printed only at Padova Neuroscience Center, University of Padova; all other authors at Bergen, Oslo or New Mexico. No author printed at DPG. 2026, vol. 52, 104078."
+source:
+  pdf_file: ~
+  pdf_path: ~
+  md5: ~
+  article_url: https://europepmc.org/articles/PMC13694425
+  iris_handle: 11577/3618469
+  note: Final article read locally from cached Europe PMC XML on 2026-11-25. No PDF processed and no external resource opened.
+  access_attempts:
+  - date: '2026-11-25'
+    url: https://europepmc.org/articles/PMC13694425
+    outcome: Full text read from the local Europe PMC XML cache of 00-shortlist.R.
+screening:
+  status: screened-reject
+  first_screened_at: '2026-11-25'
+  last_screened_at: '2026-11-25'
+  algorithm_version: online-xml-ordinary
+  algorithm_score: ~
+  algorithm_suggestion: ~
+  agent_reviewed: yes
+  reviewer: agent
+  final_decision: reject
+  final_note: "Out of scope: no author printed at DPG (Biondi only at Padova Neuroscience Center). In any case data on request only and the registration is the parent study's. 2026, vol. 52. Inventory gold OA."
+  review_mode: ordinary
+  scope:
+    corpus: DPG 2025-2026 (keyword shortlist 2026-11-25, improved 00-shortlist.R, batch 32; inventory list-2026-11-04.xlsx)
+    eligible: no
+    reason: no-DPG-affiliation-at-publication
+    citation_year: 2026
+human_override: ~
+open_science:
+  preregistration: ~
+  registered_report: ~
+  open_data: ~
+  open_code: ~
+  open_materials: ~
+  open_protocol: ~
+  open_access: yes
+  reusable_tool: ~
+resources:
+  article: https://doi.org/10.1016/j.nicl.2026.104078
+  preregistration: []
+  data: []
+  code: []
+  materials: []
+  protocol: []
+evidence:
+- claims: []
+  source: article_xml
+  location: "Front matter affiliations; Data availability; Methods (parent trial)"
+  passage: "No DPG affiliation printed. Data will be made available on request; ClinicalTrials.gov NCT04348825 refers to the parent ECT study."
+  url: https://europepmc.org/articles/PMC13694425
+  verification: agent-verified
+- claims: open_access
+  source: inventory
+  location: 'Inventory list-2026-11-04.xlsx, unpaywall: Tipologia Open Access (OA), normalized DOI match; checked 2026-11-25'
+  passage: Inventory classifies the article as gold, qualifying for the OA badge.
+  url: https://doi.org/10.1016/j.nicl.2026.104078
+  verification: unverified
+curation:
+  status: not-selected
+  why_open: ~
+  public_summary: ~
+  topics: []
+publication:
+  published: no
+  featured: no

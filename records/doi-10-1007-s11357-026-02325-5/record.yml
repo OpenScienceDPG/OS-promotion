@@ -1,0 +1,82 @@
+schema_version: 1.0
+id: doi-10-1007-s11357-026-02325-5
+doi: 10.1007/s11357-026-02325-5
+bibliography:
+  title: "Abnormal periodic and aperiodic resting-state electroencephalographic markers in Lewy body and Alzheimer's diseases with cognitive decline"
+  authors: "Matteo Carpi; Antonio Pio Afragola; Mina De Bartolo; et al.; Roberta Biundo; Simone Cauzzo; Eleonora Fiorenzato; Angelo Antonini; et al.; Claudio Babiloni"
+  journal: "GeroScience"
+  volume: /c/Users/enric
+  issue: /c/Users/enric
+  pages: /c/Users/enric
+  year: 2026
+dpg:
+  authors:
+  - Roberta Biundo
+  verified: yes
+  verification_source: "Final publisher PDF (read locally 2026-12-16): Biundo printed at Department of General Psychology, University of Padua (also Neuroscience/PNC); Cauzzo, Fiorenzato and Antonini printed only at Neuroscience/PNC although the inventory lists them. GeroScience, online 2026 (accepted 13 May 2026), no volume yet."
+source:
+  pdf_file: ~
+  pdf_path: ~
+  md5: ~
+  article_url: https://doi.org/10.1007/s11357-026-02325-5
+  iris_handle: 11577/3600899
+  note: Final article read locally from the 00-shortlist.R full-text cache on 2026-12-16. No PDF processed by the repository scripts and no external resource opened.
+  access_attempts:
+  - date: '2026-12-16'
+    url: https://doi.org/10.1007/s11357-026-02325-5
+    outcome: Final CC BY PDF read from the local full-text cache.
+screening:
+  status: screened-reject
+  first_screened_at: '2026-12-16'
+  last_screened_at: '2026-12-16'
+  algorithm_version: online-pdf-ordinary
+  algorithm_score: ~
+  algorithm_suggestion: ~
+  agent_reviewed: yes
+  reviewer: agent
+  final_decision: reject
+  final_note: "Reject as OA only: datasets not publicly available for privacy reasons, de-identified data on reasonable request; GitHub links are third-party software. Biundo printed at DPG; online 2026 without volume, recorded as 2026. Inventory hybrid OA."
+  review_mode: ordinary
+  scope:
+    corpus: DPG 2025-2026 (diagnostic hit listed 2026-11-25, batch 33; inventory list-2026-11-04.xlsx)
+    eligible: yes
+    reason: year-and-DPG-affiliation-verified
+    citation_year: 2026
+human_override: ~
+open_science:
+  preregistration: ~
+  registered_report: ~
+  open_data: ~
+  open_code: ~
+  open_materials: ~
+  open_protocol: ~
+  open_access: yes
+  reusable_tool: ~
+resources:
+  article: https://doi.org/10.1007/s11357-026-02325-5
+  preregistration: []
+  data: []
+  code: []
+  materials: []
+  protocol: []
+evidence:
+- claims: []
+  source: pdf
+  location: Data availability; Methods
+  passage: Datasets not publicly available; de-identified data on reasonable request. GitHub mentions are third-party tools.
+  url: https://doi.org/10.1007/s11357-026-02325-5
+  verification: agent-verified
+- claims: open_access
+  source: inventory
+  location: 'Inventory list-2026-11-04.xlsx, unpaywall: Tipologia Open Access (OA), normalized DOI match; checked 2026-12-16'
+  passage: Inventory classifies the article as hybrid, qualifying for the OA badge.
+  url: https://doi.org/10.1007/s11357-026-02325-5
+  verification: unverified
+curation:
+  status: not-selected
+  why_open: ~
+  public_summary: ~
+  topics: []
+publication:
+  published: no
+  featured: no

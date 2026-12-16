@@ -1,0 +1,113 @@
+schema_version: 1.0
+id: doi-10-1007-s00426-024-02064-2
+doi: 10.1007/s00426-024-02064-2
+bibliography:
+  title: "Estimating the distribution of numerosity and non-numerical visual magnitudes in natural scenes using computer vision"
+  authors: "Kuinan Hou; Marco Zorzi; Alberto Testolin"
+  journal: "Psychological Research"
+  volume: '89'
+  issue: ~
+  pages: '31'
+  year: 2025
+dpg:
+  authors:
+  - Kuinan Hou
+  - Marco Zorzi
+  - Alberto Testolin
+  verified: yes
+  verification_source: "Final article HTML on SpringerLink (university network, read 2026-12-16): all three authors at Department of General Psychology, University of Padova (Zorzi also IRCCS San Camillo, Testolin also Department of Mathematics). Psychological Research 89, article 31 (2025); published online 3 December 2024."
+source:
+  pdf_file: ~
+  pdf_path: ~
+  md5: ~
+  article_url: https://link.springer.com/article/10.1007/s00426-024-02064-2
+  iris_handle: 11577/3544087
+  note: Final article read as publisher HTML in Enrico's browser on 2026-12-16 (the local full-text cache held only the arXiv preprint, used for orientation). Not processed by the repository PDF scripts. No supporting external resource opened.
+  access_attempts:
+  - date: '2026-12-16'
+    url: https://link.springer.com/article/10.1007/s00426-024-02064-2
+    outcome: Full text read on SpringerLink with university access.
+screening:
+  status: ready
+  first_screened_at: '2026-12-16'
+  last_screened_at: '2026-12-16'
+  algorithm_version: online-html-ordinary
+  algorithm_score: ~
+  algorithm_suggestion: ~
+  agent_reviewed: yes
+  reviewer: agent
+  final_decision: keep
+  final_note: "Keep in ordinary mode, declaration-based: 'Data and code availability' states that the data and code used in this work are freely available online on GitHub, with the word GitHub hyperlinked to the CCNL-UniPD natural_scenes_pipeline repository. Resource not opened, Enrico check pending. Computational study, no preregistration expected. The pipeline itself is presented as a tool for future research: reusable_tool left null (code badge already covers it). All authors DPG; 2025, vol. 89. Inventory closed OA."
+  review_mode: ordinary
+  scope:
+    corpus: DPG 2025-2026 (diagnostic hits listed 2026-11-25, batch 33; shortlist 2026-12-16 had one item; inventory list-2026-11-04.xlsx)
+    eligible: yes
+    reason: year-and-DPG-affiliation-verified
+    citation_year: 2025
+human_override: ~
+open_science:
+  preregistration: ~
+  registered_report: ~
+  open_data: yes
+  open_code: yes
+  open_materials: ~
+  open_protocol: ~
+  open_access: no
+  reusable_tool: ~
+resources:
+  article: https://doi.org/10.1007/s00426-024-02064-2
+  preregistration: []
+  data: https://github.com/CCNL-UniPD/natural_scenes_pipeline
+  code: https://github.com/CCNL-UniPD/natural_scenes_pipeline
+  materials: []
+  protocol: []
+evidence:
+- claims:
+  - open_data
+  - open_code
+  source: article_html
+  location: Final article, Data and code availability (end of article)
+  passage: Paper declares that the data and code used in the work are freely available online on GitHub; the hyperlink points to the authors' repository. Declaration and link read; resource not opened, manual check pending.
+  url: https://github.com/CCNL-UniPD/natural_scenes_pipeline
+  verification: unverified
+- claims: open_access
+  source: inventory
+  location: 'Inventory list-2026-11-04.xlsx, unpaywall: Tipologia Open Access (OA), normalized DOI match; checked 2026-12-16'
+  passage: Inventory classifies the article as closed, which does not qualify for the OA badge.
+  url: https://doi.org/10.1007/s00426-024-02064-2
+  verification: unverified
+curation:
+  status: curated
+  why_open: I dati raccolti; Il codice usato per le analisi
+  public_summary: >-
+    Basta un'occhiata a un tavolo apparecchiato per capire se ci sono tre o dieci
+    bicchieri, senza contarli. Ma quanti oggetti vediamo di solito nelle scene di
+    tutti i giorni? Un gruppo di ricerca dell'Università di Padova ha costruito una
+    catena di programmi di intelligenza artificiale che guarda una foto, riconosce
+    gli oggetti e ne ritaglia il contorno. Provato su migliaia di immagini
+    quotidiane, il sistema ha dato risultati simili a quelli di persone esperte.
+    Le foto con pochi oggetti sono risultate molto più comuni di quelle affollate,
+    e il numero di oggetti è legato in modo stabile ad altre caratteristiche, come
+    la loro grandezza e quanto sono fitti. Secondo gli autori, questi legami
+    aiutano a capire perché grandezza e densità a volte influenzano le nostre
+    stime. Un nuovo strumento per studiare il senso del numero nel mondo reale.
+  topics: []
+  resource_review:
+    status: pending
+    assigned_to: Enrico
+    practices:
+    - open_data
+    - open_code
+  summary_review:
+    by: agent
+    at: '2026-12-16'
+    scientific_check: pass
+    editorial_check: pass
+    fact_sources:
+    - 'Abstract/Introduction: humans and animals approximately perceive the number of objects without counting; models are usually trained on synthetic stimuli, so the natural distribution of numerosity is of interest.'
+    - 'Methods: pipeline combining a multimodal large language model (object labels), an open-set object detector (bounding boxes) and a segmentation model (silhouettes); calibrated and validated on MSCOCO and PASCAL photographs of everyday scenes.'
+    - 'Results/Discussion: satisfactory match with human expert annotations; images with few items far more frequent, following a power law; correlational structure between numerosity and cumulative area, item size, convex hull and density stable across datasets and homogeneous/heterogeneous scenes; authors suggest these ecological correlations help explain non-numerical biases in numerosity judgements.'
+    review_note: 'Scientific reread: relations described as associations, interpretation attributed to the authors, no claim about humans tested. The opening table example is an everyday illustration, not a study fact. Editorial reread: pipeline explained without technical names.'
+publication:
+  published: no
+  featured: no

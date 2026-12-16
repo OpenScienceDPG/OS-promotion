@@ -1,0 +1,84 @@
+schema_version: 1.0
+id: doi-10-1007-s10072-026-08816-9
+doi: 10.1007/s10072-026-08816-9
+bibliography:
+  title: "Cerebellar volumes' selective association with MoCA over MMSE: a diagnostic insight into mild cognitive impairment and mild dementia"
+  authors: "Maria Devita; Chiara Ceolin; Chiara Begliomini; Michela Sarlo; Alessandra Coin; Alessandra Bertoldo; Giuseppe Sergi; Daniela Mapelli; Marina De Rui"
+  journal: "Neurological Sciences"
+  volume: '47'
+  issue: '2'
+  pages: '186'
+  year: 2026
+dpg:
+  authors:
+  - Maria Devita
+  - Chiara Begliomini
+  - Daniela Mapelli
+  verified: yes
+  verification_source: "Final article XML (Europe PMC PMC12823735, read locally 2026-11-25): Devita, Begliomini and Mapelli at Department of General Psychology (DPG), University of Padua. 2026, 47(2), 186."
+source:
+  pdf_file: ~
+  pdf_path: ~
+  md5: ~
+  article_url: https://europepmc.org/articles/PMC12823735
+  iris_handle: 11577/3582444
+  note: Final article read locally from cached Europe PMC XML on 2026-11-25. No PDF processed and no external resource opened.
+  access_attempts:
+  - date: '2026-11-25'
+    url: https://europepmc.org/articles/PMC12823735
+    outcome: Full text read from the local Europe PMC XML cache of 00-shortlist.R.
+screening:
+  status: screened-reject
+  first_screened_at: '2026-11-25'
+  last_screened_at: '2026-11-25'
+  algorithm_version: online-xml-ordinary
+  algorithm_score: ~
+  algorithm_suggestion: ~
+  agent_reviewed: yes
+  reviewer: agent
+  final_decision: reject
+  final_note: "Reject as OA only: retrospective study, data on reasonable request; figshare link is a cited third-party template. Devita, Begliomini and Mapelli printed at DPG; 2026, 47(2). Inventory hybrid OA."
+  review_mode: ordinary
+  scope:
+    corpus: DPG 2025-2026 (keyword shortlist 2026-11-25, improved 00-shortlist.R, batch 32; inventory list-2026-11-04.xlsx)
+    eligible: yes
+    reason: year-and-DPG-affiliation-verified
+    citation_year: 2026
+human_override: ~
+open_science:
+  preregistration: ~
+  registered_report: ~
+  open_data: ~
+  open_code: ~
+  open_materials: ~
+  open_protocol: ~
+  open_access: yes
+  reusable_tool: ~
+resources:
+  article: https://doi.org/10.1007/s10072-026-08816-9
+  preregistration: []
+  data: []
+  code: []
+  materials: []
+  protocol: []
+evidence:
+- claims: []
+  source: article_xml
+  location: "Data availability; reference list"
+  passage: "Data will be available by the authors on reasonable request. The figshare DOI is the cited third-party ANTs brain template dataset."
+  url: https://europepmc.org/articles/PMC12823735
+  verification: agent-verified
+- claims: open_access
+  source: inventory
+  location: 'Inventory list-2026-11-04.xlsx, unpaywall: Tipologia Open Access (OA), normalized DOI match; checked 2026-11-25'
+  passage: Inventory classifies the article as hybrid, qualifying for the OA badge.
+  url: https://doi.org/10.1007/s10072-026-08816-9
+  verification: unverified
+curation:
+  status: not-selected
+  why_open: ~
+  public_summary: ~
+  topics: []
+publication:
+  published: no
+  featured: no

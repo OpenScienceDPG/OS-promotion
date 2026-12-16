@@ -1,0 +1,82 @@
+schema_version: 1.0
+id: doi-10-1007-s10071-025-02031-3
+doi: 10.1007/s10071-025-02031-3
+bibliography:
+  title: "ManyFishes: a big team science collaboration on fish comparative cognition"
+  authors: "Laurent Prétôt; Christian Agrillo; Benjamin C. Bluck; María J. Cabrera-Álvarez; Yseult Héjja-Brichard; Kyndal Irwin; Annabell Klinke; Tyrone Lucon-Xiccato; Cait Newport; Ronen Segev; Justin Yeager"
+  journal: "Animal Cognition"
+  volume: '29'
+  issue: '1'
+  pages: '12'
+  year: 2026
+dpg:
+  authors:
+  - Christian Agrillo
+  verified: yes
+  verification_source: "Final article XML (Europe PMC PMC12819542, read locally 2026-11-25): Agrillo at Department of General Psychology, University of Padova (with Padova Neuroscience Center). Animal Cognition 2026, 29(1), 12; online 16 December 2025."
+source:
+  pdf_file: ~
+  pdf_path: ~
+  md5: ~
+  article_url: https://europepmc.org/articles/PMC12819542
+  iris_handle: 11577/3583469
+  note: Final article read locally from cached Europe PMC XML on 2026-11-25. No PDF processed and no external resource opened.
+  access_attempts:
+  - date: '2026-11-25'
+    url: https://europepmc.org/articles/PMC12819542
+    outcome: Full text read from the local Europe PMC XML cache of 00-shortlist.R.
+screening:
+  status: screened-reject
+  first_screened_at: '2026-11-25'
+  last_screened_at: '2026-11-25'
+  algorithm_version: online-xml-ordinary
+  algorithm_score: ~
+  algorithm_suggestion: ~
+  agent_reviewed: yes
+  reviewer: agent
+  final_decision: reject
+  final_note: "Reject as OA only: review presenting the ManyFishes big team science network; Data availability states that no datasets were generated or analysed. Project website and communication channels are coordination infrastructure, not a shared study resource or reusable tool of this paper. Agrillo printed at DPG; 2026, 29(1). Inventory gold OA."
+  review_mode: ordinary
+  scope:
+    corpus: DPG 2025-2026 (diagnostic scan of low-signal inventory papers 2026-11-25, batch 31; shortlist 2026-11-25 empty; inventory list-2026-11-04.xlsx)
+    eligible: yes
+    reason: year-and-DPG-affiliation-verified
+    citation_year: 2026
+human_override: ~
+open_science:
+  preregistration: ~
+  registered_report: ~
+  open_data: ~
+  open_code: ~
+  open_materials: ~
+  open_protocol: ~
+  open_access: yes
+  reusable_tool: ~
+resources:
+  article: https://doi.org/10.1007/s10071-025-02031-3
+  preregistration: []
+  data: []
+  code: []
+  materials: []
+  protocol: []
+evidence:
+- claims: []
+  source: article_xml
+  location: Data availability; ManyFishes infrastructure section
+  passage: No datasets were generated or analysed during the current study. The network website, email, mailing list and Slack are described as coordination infrastructure; no registration, data, code or materials of a study in this paper.
+  url: https://europepmc.org/articles/PMC12819542
+  verification: agent-verified
+- claims: open_access
+  source: inventory
+  location: 'Inventory list-2026-11-04.xlsx, unpaywall: Tipologia Open Access (OA), normalized DOI match; checked 2026-11-25'
+  passage: Inventory classifies the article as gold, qualifying for the OA badge.
+  url: https://doi.org/10.1007/s10071-025-02031-3
+  verification: unverified
+curation:
+  status: not-selected
+  why_open: ~
+  public_summary: ~
+  topics: []
+publication:
+  published: no
+  featured: no

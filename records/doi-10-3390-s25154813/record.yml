@@ -1,0 +1,82 @@
+schema_version: 1.0
+id: doi-10-3390-s25154813
+doi: 10.3390/s25154813
+bibliography:
+  title: "Can a Commercially Available Smartwatch Device Accurately Measure Nighttime Sleep Outcomes in Individuals with Knee Osteoarthritis and Comorbid Insomnia? A Comparison with Home-Based Polysomnography"
+  authors: "Céline Labie; Nils Runge; Zosia Goossens; Olivier Mairesse; Jo Nijs; Anneleen Malfliet; Dieter Van Assche; Kurt de Vlam; Luca Menghini; Sabine Verschueren; Liesbet De Baets"
+  journal: "Sensors"
+  volume: '25'
+  issue: '15'
+  pages: '4813'
+  year: 2025
+dpg:
+  authors:
+  - Luca Menghini
+  verified: yes
+  verification_source: "Final article XML (Europe PMC PMC12349529, read locally 2026-12-16): Menghini at Department of General Psychology, University of Padova. Sensors 2025, 25(15), 4813."
+source:
+  pdf_file: ~
+  pdf_path: ~
+  md5: ~
+  article_url: https://europepmc.org/articles/PMC12349529
+  iris_handle: 11577/3581666
+  note: Final article read locally from the 00-shortlist.R full-text cache on 2026-12-16. No PDF processed by the repository scripts and no external resource opened.
+  access_attempts:
+  - date: '2026-12-16'
+    url: https://europepmc.org/articles/PMC12349529
+    outcome: Full text read from the local Europe PMC XML cache of 00-shortlist.R.
+screening:
+  status: screened-reject
+  first_screened_at: '2026-12-16'
+  last_screened_at: '2026-12-16'
+  algorithm_version: online-xml-ordinary
+  algorithm_score: ~
+  algorithm_suggestion: ~
+  agent_reviewed: yes
+  reviewer: agent
+  final_decision: reject
+  final_note: "Reject as OA only: all data available upon reasonable request; NCT05387473 is the registration of the parent RCT (this is a secondary validation analysis of screening and post-intervention data); the open-source R code cited is from an earlier Menghini paper. Menghini printed at DPG; 2025, 25(15). Inventory gold OA."
+  review_mode: ordinary
+  scope:
+    corpus: DPG 2025-2026 (shortlist 2026-12-16 priority 3, batch 33; inventory list-2026-11-04.xlsx)
+    eligible: yes
+    reason: year-and-DPG-affiliation-verified
+    citation_year: 2025
+human_override: ~
+open_science:
+  preregistration: ~
+  registered_report: ~
+  open_data: ~
+  open_code: ~
+  open_materials: ~
+  open_protocol: ~
+  open_access: yes
+  reusable_tool: ~
+resources:
+  article: https://doi.org/10.3390/s25154813
+  preregistration: []
+  data: []
+  code: []
+  materials: []
+  protocol: []
+evidence:
+- claims: []
+  source: article_xml
+  location: Data Availability Statement; Methods (study design, statistical analysis)
+  passage: Data available upon reasonable request. The trial registration belongs to the parent RCT; the open-source code cited is from an earlier paper.
+  url: https://europepmc.org/articles/PMC12349529
+  verification: agent-verified
+- claims: open_access
+  source: inventory
+  location: 'Inventory list-2026-11-04.xlsx, unpaywall: Tipologia Open Access (OA), normalized DOI match; checked 2026-12-16'
+  passage: Inventory classifies the article as gold, qualifying for the OA badge.
+  url: https://doi.org/10.3390/s25154813
+  verification: unverified
+curation:
+  status: not-selected
+  why_open: ~
+  public_summary: ~
+  topics: []
+publication:
+  published: no
+  featured: no
